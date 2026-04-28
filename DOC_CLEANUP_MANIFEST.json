@@ -1,0 +1,29 @@
+{
+  "package": "product-site-starter.zip",
+  "template_type": "Option A \u2014 internal reusable static product-site starter",
+  "active_docs_kept": [
+    "README.md",
+    "TEMPLATE_GUIDE.md",
+    "CONTENT_REPLACEMENT_MAP.md",
+    "SITE_CHECKLIST.md"
+  ],
+  "removed_from_active_folder": [
+    "MARKIVE_EXTERNAL_LAUNCH_PLAN.md",
+    "PHASE30A_VISUAL_POLISH_README.md",
+    "PHASE30B_PRODUCT_QUALITY_PASS_README.md",
+    "PHASE30C_CONVERSION_MOTION_README.md",
+    "PHASE30D_SITEWIDE_QUALITY_README.md",
+    "PHASE30E_FINAL_SITE_POLISH_README.md",
+    "PHASE30F_ALIGNMENT_LAYOUT_README.md",
+    "PHASE30G_HOMEPAGE_TYPOGRAPHY_README.md",
+    "PHASE31A_TOKEN_REFACTOR_README.md",
+    "PHASE31B_AI_FLOW_TOKEN_TUNING_README.md",
+    "PHASE31B_REPAIR_FULL_STYLES_README.md"
+  ],
+  "notes": [
+    "Phase/patch README files were removed from the active template package.",
+    "The package preserves the working HTML/CSS/JS/assets site files.",
+    "The included docs replace the prior phase-document sprawl.",
+    "Use this as your internal reusable starter, not as a generic public template without replacing Markive-specific content."
+  ]
+}
